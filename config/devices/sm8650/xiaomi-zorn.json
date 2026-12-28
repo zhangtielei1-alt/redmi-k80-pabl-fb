@@ -1,0 +1,215 @@
+{
+  "soc": "sm8650",
+  "silicon": "Sm8650",
+  "device": "xiaomi-zorn",
+  "product_tag": "ZORN",
+  "aliases": [
+    "zorn",
+    "24117RK2CC",
+    "24117RK2CG",
+    "Redmi K80",
+    "POCO F7 Pro",
+    "xiaomi-zorn"
+  ],
+  "package": "LanaiPkg",
+  "platform_build_script": "Platforms/LanaiPkg/PlatformBuildNoSb.py",
+  "fd_filename": "SM8650_EFI.fd",
+  "silicon_seed_from": "git_checkout",
+  "extra_submodules": [],
+  "bootshim": {
+    "mode": "default",
+    "uefi_base": "0xFF300000",
+    "uefi_size": "0x00400000",
+    "custom_src": null
+  },
+  "bootimg": {
+    "header_version": 4,
+    "pagesize": 4096,
+    "os_version": "13.0.0",
+    "os_patch_level": "2023-04-01",
+    "payload_mode": "postbuild_bootpayload",
+    "append_dtb": null,
+    "output_image_name": "uefi_zorn_nosb_v4.img",
+    "intermediate_fd_name": "SM8650_EFI_ZORN_NOSB.fd",
+    "intermediate_dtb": {
+      "src": "Platforms/LanaiPkg/Device/xiaomi-zorn/DeviceTreeBlob/Android/android-zorn.dtb",
+      "dst": "zorn_sm8650.dtb"
+    }
+  },
+  "oem_profile": {
+    "library": "xiaomi",
+    "has_oemowninfo": false,
+    "has_rpmb_region": false,
+    "has_boardid_dxe": false,
+    "has_bl_unlock_sn": false,
+    "wifi_only_no_imei": false,
+    "has_xiaomi_miproduct_noavb_patch": true,
+    "supports_no_avb": true,
+    "fastboot_hotkey": "vol_up_down",
+    "boot_hw_wdog_guard": true
+  },
+  "firmware_extract": {
+    "baseline_version": "OS4.0.3.0.XOKCNXM",
+    "uefi_elf_sha256": "32d132d28c9885df5a5793d4200f282c153dfebd841c4e5ee33ee621a157ef10",
+    "vendor_boot_sha256": "88a64734feb09f1c1fe99447a32942b2860a398b769e23eec58efea1264d1fce",
+    "android_dtb_model": null,
+    "android_dtb_sha256": "451d15ec5932f66ff21728fb128e741fefb59c795730bdb31e2ceceb9e40b231",
+    "expected_raw_files_count": 72,
+    "dxe_guids": {
+      "QcomPkg/Drivers/Smp2pDxe/Smp2pDxe.inf": "23f4e10e-3050-4073-b94c-b80d7ebc959e",
+      "QcomPkg/Drivers/RscDxe/RscDxe.inf": "ea888df7-d431-44af-844c-7b29390f2758",
+      "QcomPkg/Drivers/TzDxe/ScmDxeCompat.inf": "4b4973ee-401b-4f36-a6a9-533dfccdfc33",
+      "QcomPkg/Drivers/TzDxe/TzDxeLA.inf": "cf6dfc66-14ab-4e13-84db-9c02912d1404",
+      "QcomPkg/Drivers/ShmBridgeDxe/ShmBridgeDxeLA.inf": "41ebb6a6-2c19-4c02-841d-848ce004a282",
+      "QcomPkg/Drivers/QcomChargerDxe/QcomChargerDxeLA.inf": "4bce7f36-428e-4393-99e3-7e0844404dba",
+      "QcomPkg/Drivers/VerifiedBootDxe/VerifiedBootDxe.inf": "fd975fb5-92c3-40b3-b05c-9c434326ab64",
+      "QcomPkg/Drivers/FvUtilsDxe/FvUtilsDxe.inf": "16ae0290-fd71-4e89-8fe1-39a838cb538d"
+    },
+    "patched_dxe_sha256": {
+      "UFSDxe": "3b63e65533ff8bfeca3e4c3b47de0174d788fee70b1077e2e51fac4021350872",
+      "UsbConfigDxe": "3a56a600921f05fa9b30dc9cd410f02b57643c159b06239bda00483809a77a23",
+      "ClockDxe": "e6a924e8d294548b7e70ff83e2216e40262710af2a5e5816b546c8989b1e9994",
+      "PmicDxe": "ad60b0ff1fe8224026df7d35209e4d167c26b345c955752f8bd9eb958be1a265",
+      "QcomChargerDxe": "ef2940c3bee2c567b3b95b1d414ff511fee968860422ea60933ddb308d994851",
+      "QcomWDogDxe": "a46318a52aa819d6711c4d418a6886effb8843b91aa2dc1788a6808604d664a3",
+      "SPMIDxe": "92d56a018f295fb78e75aee272b27ea1e70466996c8d92194a9d088a95377562"
+    }
+  },
+  "verify": {
+    "expected_resolution": [
+      1440,
+      3200
+    ],
+    "smbios_tokens": [
+      "Xiaomi",
+      "Redmi K80",
+      "zorn"
+    ],
+    "abl_product": "zorn",
+    "banner_model": "Redmi K80",
+    "local_extracted_dir": null,
+    "omitted_dxe_guids": [
+      "7942a7eb-b7d5-4e2e-b908-831e4de55b58",
+      "3cf7f36e-5a97-496a-bb4b-d4f9937fa311"
+    ],
+    "required_dxe_guids": {},
+    "required_raw_files": [
+      "Panel_N11u_42_02_0a_amoled_dsc_cmd.xml",
+      "sprconfig_n11u_42_02_0a_dsc_cmd.xml"
+    ],
+    "apriori_order": [],
+    "dxe_binary_patches": {
+      "UFSDxe": [
+        [
+          "0x0B008",
+          "210080d2db060094"
+        ],
+        [
+          "0x12164",
+          "e00313aa0100805259fcff9703000014"
+        ],
+        [
+          "0x1A4B0",
+          "00008052c0035fd6"
+        ]
+      ],
+      "UsbConfigDxe": [
+        [
+          "0x041E8",
+          "96000014"
+        ],
+        [
+          "0x0561C",
+          "0d000014"
+        ]
+      ],
+      "ClockDxe": [
+        [
+          "0xA6F4",
+          "000080d2c0035fd6"
+        ]
+      ],
+      "PmicDxe": [
+        [
+          "0x143EC",
+          "00008052c0035fd6"
+        ],
+        [
+          "0x1DAB4",
+          "00008052c0035fd6"
+        ]
+      ],
+      "QcomChargerDxe": [
+        [
+          "0x08A80",
+          "68008052080000b9e0031faac0035fd6"
+        ],
+        [
+          "0x0E8A0",
+          "086a9852080000b9e0031faac0035fd6"
+        ],
+        [
+          "0x0F00C",
+          "e0031faa"
+        ],
+        [
+          "0x0F014",
+          "22038052"
+        ]
+      ],
+      "QcomWDogDxe": [
+        [
+          "0x022A4",
+          "00008052c0035fd6"
+        ]
+      ],
+      "SPMIDxe": [
+        [
+          "0x0154C",
+          "00008052c0035fd6"
+        ],
+        [
+          "0x02E58",
+          "00008052c0035fd6"
+        ]
+      ]
+    },
+    "memory_map_checks": [
+      {
+        "name": "UEFI FD",
+        "addr": "0xFF300000",
+        "length": "0x00400000"
+      },
+      {
+        "name": "FD Reserved I",
+        "addr": "0xA7000000",
+        "length": "0x00400000"
+      },
+      {
+        "name": "DXE Heap",
+        "addr": "0xB8000000",
+        "length": "0x1BA00000"
+      },
+      {
+        "name": "Kernel Log",
+        "addr": "0xF9000000",
+        "length": "0x00200000"
+      },
+      {
+        "name": "Display Reserved",
+        "addr": "0xFC400000",
+        "length": "0x02B00000"
+      }
+    ],
+    "sec_finder_token": "PakalaSecFinder",
+    "dload_cookie_addr": "0x01FD9000",
+    "check_bds_linuxloader_only": true,
+    "check_sec_finder_unit": false,
+    "check_gpt4_templates": false,
+    "top_safe_area_px": 120
+  },
+  "release": {
+    "include_gpt_tool": false,
+    "generate_update_json": true
+  }
+}
