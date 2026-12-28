@@ -58,6 +58,6 @@ zorn 的官方线刷包中未单独提供 `gpt_main4.bin`，但提供了官方 `
 - `extract_dxe.py --device sm8650/xiaomi-zorn --firmware <OS4.0.3.0 OTA/解包目录>`：64 个原厂 DXE，7 个严格打补丁，72 个 RawFiles，DTB 校验通过
 - `verify_rebuilt_images.py --device-spec sm8650/xiaomi-zorn`：`ALL VERIFICATION CHECKS PASSED.`
 - 单文件尾随引导镜像：`pack_trailing` 字节级逆向还原校验通过（`roundtrip=EXACT`），原厂 boot SHA-256 一致
-- 离线状态机模拟：`/root/workspace/zorn-sim/simulate.py` 全流程通过
+- 离线状态机模拟（备份门禁、非破坏测试、ABL/boot/GPT 写入、尾随 Android 启动与原厂回滚）全流程通过
 
 尚未完成：真机 `fastboot boot`、N11u 面板目检、旧 ABL 的 NO_AVB 判定、Android 启动、FBE 解密与 OTA 迁移。

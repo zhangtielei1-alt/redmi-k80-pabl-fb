@@ -6,6 +6,10 @@
 
 > 当前状态：适配源码已完成 7 个 Post-ABL DXE 补丁定位、SM8650 平台接入、EDK2 干净构建与 `verify_rebuilt_images.py --device-spec sm8650/xiaomi-zorn` 全量校验（`ALL VERIFICATION CHECKS PASSED.`），并已通过离线状态机模拟；尚未在真机完成 `fastboot boot`、刷入与 Android 启动验证。首次使用请先备份，并先做非破坏性内存引导测试。
 
+## 成品下载
+
+- [GitHub Releases：红米 K80 标准版 PABL-FB 成品包（适配包 + 一键引导包）](https://github.com/zhangtielei1-alt/redmi-k80-pabl-fb/releases/latest)
+
 ## 本仓库包含
 
 - `config/devices/sm8650/xiaomi-zorn.json`：K80 标准版声明式设备档案（基线哈希、7 个驱动补丁、内存映射断言等）
