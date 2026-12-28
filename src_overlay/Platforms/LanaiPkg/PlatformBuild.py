@@ -1,5 +1,5 @@
 # @file
-# Script to Build UEFI firmware for SM8750 (LanaiPkg)
+# Script to Build UEFI firmware for SM8650 (LanaiPkg)
 #
 # Copyright (c) Microsoft Corporation.
 # SPDX-License-Identifier: BSD-2-Clause-Patent
