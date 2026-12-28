@@ -138,7 +138,7 @@ echo   NO_AVB GPT4  : %GPTA%
 echo ================================================================================
 echo 严禁在刷入过程中拔线或断电。确认继续请输入 ZORN：
 set "CONFIRM="
-set /p "CONFIRM=请输入 MIRO 确认："
+set /p "CONFIRM=请输入 ZORN 确认："
 if /i not "!CONFIRM!"=="ZORN" (
   echo 已取消。
   goto :PAUSE_MENU
