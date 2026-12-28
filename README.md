@@ -1,8 +1,9 @@
 # Redmi K80 标准版 (zorn) PABL-FB 适配
 
-面向红米 K80 标准版（`zorn` / `24117RK2CC` / `24117RK2CG` / POCO F7 Pro）的 [PABL-FB](https://github.com/WASDDestroy/post-abl-fastboot) 设备适配源码与离线引导脚本。K80 标准版使用骁龙 8 Gen 3（SM8650 / `LanaiPkg`）
+面向红米 K80 标准版（`zorn` / `24117RK2CC` / `24117RK2CG` / POCO F7 Pro）的 [PABL-FB](https://github.com/WASDDestroy/post-abl-fastboot) 设备适配源码与离线引导脚本。
+K80 标准版使用骁龙 8 Gen 3（SM8650 / `LanaiPkg`）
 
-锁定基线：国行 HyperOS 4 `OS4.0.3.0.XOKCNXM`（Android 17，安全补丁 2026-10-01）。
+支持系统：国行 HyperOS 4 `OS4.0.3.0.XOKCNXM`（Android 17，安全补丁 2026-10-01）。
 
 > 当前状态：适配源码已完成 7 个 Post-ABL DXE 补丁定位、SM8650 平台接入、EDK2 干净构建与 `verify_rebuilt_images.py --device-spec sm8650/xiaomi-zorn` 全量校验（`ALL VERIFICATION CHECKS PASSED.`），并已通过离线状态机模拟；尚未在真机完成 `fastboot boot`、刷入与 Android 启动验证。首次使用请先备份，并先做非破坏性内存引导测试。
 
