@@ -2004,12 +2004,12 @@ index 0000000..9a62e72
 +  CacheMaintenanceLib
 diff --git b/src_overlay/Platforms/LanaiPkg/PlatformBuild.py b/src_overlay/Platforms/LanaiPkg/PlatformBuild.py
 new file mode 100644
-index 0000000..64b8b55
+index 0000000..2316623
 --- /dev/null
 +++ b/src_overlay/Platforms/LanaiPkg/PlatformBuild.py
 @@ -0,0 +1,222 @@
 +# @file
-+# Script to Build UEFI firmware for SM8750 (LanaiPkg)
++# Script to Build UEFI firmware for SM8650 (LanaiPkg)
 +#
 +# Copyright (c) Microsoft Corporation.
 +# SPDX-License-Identifier: BSD-2-Clause-Patent
@@ -2232,12 +2232,12 @@ index 0000000..64b8b55
 +        Edk2PlatformBuild().Invoke()
 diff --git b/src_overlay/Platforms/LanaiPkg/PlatformBuildNoSb.py b/src_overlay/Platforms/LanaiPkg/PlatformBuildNoSb.py
 new file mode 100644
-index 0000000..24ac429
+index 0000000..0f0453a
 --- /dev/null
 +++ b/src_overlay/Platforms/LanaiPkg/PlatformBuildNoSb.py
 @@ -0,0 +1,222 @@
 +# @file
-+# Script to Build UEFI firmware for SM8750 (LanaiPkg)
++# Script to Build UEFI firmware for SM8650 (LanaiPkg)
 +#
 +# Copyright (c) Microsoft Corporation.
 +# SPDX-License-Identifier: BSD-2-Clause-Patent
