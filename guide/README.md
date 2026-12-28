@@ -21,6 +21,18 @@ SHA-256: 9d194fc871dc6d0380472ad27763e7394fd248caf5ba0c7122ca55de4696355b
 
 firmware/abl_OS3.0.300.7.WOKCNXM_zorn.img
 SHA-256: ca618beb1dc0459668f4faeb2b567d9dc4ad8cfec62d494e7ebbc8f2473bb319
+
+firmware/Fastboot_GPT_both4_A.bin
+SHA-256: 581cee3051e4ffc7aa1b98d174187e4681dd0e356fb25ad1a96ba18f2542a5da
+
+restore/Fastboot_GPT_both4_stock_A.bin
+SHA-256: a6b2a71e7da771e00b5ac2eadc26a3ffb1908e3b3878a639a110fe69902a82fa
+
+restore/boot_OS4.0.3.0.XOKCNXM_stock.img
+SHA-256: b0c005bef433ccf00709526f2b3ba7fffd33d1d795274f3042af024ff0935dd1
+
+restore/abl_OS4.0.3.0.XOKCNXM_stock.img
+SHA-256: 515570211333eff86163b8d6daa651bf8141151ded3adf86a7e940045f864b61
 ```
 
 ## 使用前准备

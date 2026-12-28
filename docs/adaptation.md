@@ -23,6 +23,15 @@
 | `abl.img`（OS4.0.3.0 原厂） | `515570211333eff86163b8d6daa651bf8141151ded3adf86a7e940045f864b61` |
 | `abl.img`（OS3.0.300.7 旧版，NO_AVB 用） | `ca618beb1dc0459668f4faeb2b567d9dc4ad8cfec62d494e7ebbc8f2473bb319` |
 
+## GPT4 与引导镜像
+
+zorn 的官方线刷包中未单独提供 `gpt_main4.bin`，但提供了官方 `gpt_backup4.bin` 与 `rawprogram4_WIPE_PARTITIONS.xml`。适配时由官方 `gpt_backup4.bin` 按标准 GPT 主/备份对称关系重建主 GPT4（PMBR + 主头 + 分区数组，CRC 由 `gpt_tool.py` 校验，分区布局与 `rawprogram4_WIPE_PARTITIONS.xml` 一致；`last_parti` 按 Qualcomm 原厂惯例保持未展开，`fastboot flash partition:4` 的 compacted `gpt_both` 由 stock fastboot 自动展开）。由此生成：
+
+- `Fastboot_GPT_both4_A.bin`（NO_AVB A 槽：`vbmeta_a -> xbmeta_a`；zorn 的 LUN4 没有 `pvmfw` 分区）：SHA-256 `581cee3051e4ffc7aa1b98d174187e4681dd0e356fb25ad1a96ba18f2542a5da`
+- `Fastboot_GPT_both4_stock_A.bin`（原厂 stock 布局、原厂 A/B 属性、`active_slot=a`）：SHA-256 `a6b2a71e7da771e00b5ac2eadc26a3ffb1908e3b3878a639a110fe69902a82fa`
+- `NoAvb_GPT_main4_A.bin`（未压缩 NO_AVB 主表，24 KiB）：仅用于检查/参考
+- `gpt_main4_stock_zorn.bin`（重建的原厂主 GPT4，24 KiB）：仅用于检查/参考
+
 ## 适配细节
 
 - 显示：1440×3200 CMD-Mode OLED，`Panel_N11u_42_02_0a_amoled_dsc_cmd.xml` / `sprconfig_n11u_42_02_0a_dsc_cmd.xml`，180×168 控制台，顶部安全区 120px
